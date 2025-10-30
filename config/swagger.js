@@ -5,7 +5,7 @@ const swaggerDefinition = {
   info: {
     title: 'TaxPal API Documentation',
     version: '1.0.0',
-    description: 'Complete API documentation for TaxPal - Tax Management System',
+    description: 'Complete API documentation for TaxPal - Tax Management System.',
     contact: {
       name: 'TaxPal Support',
       email: 'support@taxpal.com'
@@ -22,13 +22,6 @@ const swaggerDefinition = {
     }
   ],
   components: {
-    securitySchemes: {
-      bearerAuth: {
-        type: 'http',
-        scheme: 'bearer',
-        bearerFormat: 'JWT'
-      }
-    },
     schemas: {
       User: {
         type: 'object',
